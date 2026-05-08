@@ -1,0 +1,6 @@
+node_modules/
+.DS_Store
+
+# Template Repository 用設定
+# Repository 作成後、この ignore 設定を削除してください。
+package-lock.json
